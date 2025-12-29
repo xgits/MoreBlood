@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f3d3e" />
+    <title>历史列表 - 血流成河记分</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-title">历史列表</div>
+        <div class="brand-sub">按局查看损益</div>
+      </div>
+      <div class="top-actions">
+        <a href="index.html" class="btn">返回当局</a>
+        <button id="btn-clear-history" class="btn danger">清空历史数据</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>当天汇总</h2>
+        <div class="hint" id="today-range"></div>
+        <div id="today-summary" class="totals"></div>
+      </section>
+
+      <section class="panel">
+        <h2>历史汇总</h2>
+        <div class="filter-row">
+          <div class="field">
+            <label>开始日期</label>
+            <input id="range-start" type="date" />
+          </div>
+          <div class="field">
+            <label>结束日期</label>
+            <input id="range-end" type="date" />
+          </div>
+          <div class="field">
+            <label>操作</label>
+            <div class="actions">
+              <button id="btn-apply-range" class="btn">应用</button>
+              <button id="btn-clear-range" class="btn">清空</button>
+            </div>
+          </div>
+        </div>
+        <div class="hint" id="all-range">统计全部历史记录</div>
+        <div id="all-summary" class="totals"></div>
+      </section>
+
+      <section class="panel">
+        <h2>历史记录</h2>
+        <div id="history-list" class="list"></div>
+      </section>
+    </main>
+
+    <script src="history.js"></script>
+  </body>
+</html>

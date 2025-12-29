@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f3d3e" />
+    <title>宜昌血流成河记分</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-title">血流成河·记分</div>
+      </div>
+      <div class="top-actions">
+        <a href="history.html" class="btn">历史列表</a>
+        <button id="btn-new-round" class="btn primary">新开一局</button>
+        <button id="btn-reset" class="btn danger">清空本局数据</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>开门与换三张</h2>
+        <div class="dice-grid">
+          <div class="dice-block">
+            <div class="dice-title">开门掷骰（两颗）</div>
+            <div class="dice-row" id="open-dice-row"></div>
+            <div class="dice-row" id="open-dice-row-2"></div>
+            <div class="result-row">
+              <div class="result-pair">
+                <span class="result-label">开门方向</span>
+                <span id="open-target" class="badge">-</span>
+              </div>
+              <div class="result-pair">
+                <span class="result-label">切牌数字</span>
+                <span id="cut-position" class="badge">-</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dice-block">
+            <div class="dice-title">换三张掷骰（单颗）</div>
+            <div class="dice-row" id="exchange-dice-row"></div>
+            <div class="result-row">
+              <span class="result-label">换三张对象</span>
+              <span id="exchange-target" class="badge">-</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>刮风下雨（杠）</h2>
+        <div class="kong-variant">
+          <div class="card-grid">
+            <div class="card">
+              <div id="kong-melded-grid" class="kong-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>胡牌</h2>
+        <div class="kong-variant">
+          <div id="win-discard-grid" class="win-grid"></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>终局罚分</h2>
+        <div id="penalty-grid" class="win-grid"></div>
+        <div class="actions">
+          <button id="btn-apply-penalty" class="btn">结算罚分</button>
+        </div>
+        <div class="hint">花猪：给非花猪每人 16；查大叫：给听牌玩家按其牌型计算</div>
+      </section>
+
+    </main>
+
+    <aside class="sidebar">
+      <section class="panel sticky">
+        <h2>本局分数</h2>
+        <div class="totals-block">
+          <div id="totals-round" class="totals"></div>
+        </div>
+        <div class="totals-block">
+          <h2>事件流</h2>
+          <div id="event-list" class="list"></div>
+        </div>
+      </section>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+</html>

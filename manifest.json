@@ -1,0 +1,9 @@
+{
+  "name": "宜昌血流成河记分",
+  "short_name": "血流成河",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#0f3d3e",
+  "icons": []
+}

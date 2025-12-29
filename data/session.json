@@ -1,0 +1,26 @@
+{
+  "rounds": [],
+  "ledger": [],
+  "players": [
+    {
+      "id": "p-E",
+      "name": "爸",
+      "seat": "E"
+    },
+    {
+      "id": "p-S",
+      "name": "妈",
+      "seat": "S"
+    },
+    {
+      "id": "p-W",
+      "name": "晶晶",
+      "seat": "W"
+    },
+    {
+      "id": "p-N",
+      "name": "电",
+      "seat": "N"
+    }
+  ]
+}
